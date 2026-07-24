@@ -1,0 +1,20 @@
+# Copy to .dev.vars for local development. Never commit the real file.
+OPENAI_API_KEY="sk-proj-..."
+APP_ACCESS_TOKEN="choose-a-long-random-passphrase"
+
+# The HTTPS hostname routed by Cloudflare Tunnel to 127.0.0.1:8642.
+# Supply the origin only; do not append /v1.
+HERMES_API_URL="https://hermes-api.example.com"
+HERMES_API_KEY="the-same-value-as-Hermes-API_SERVER_KEY"
+
+# Optional, but recommended when the Tunnel hostname is protected by Access.
+CF_ACCESS_CLIENT_ID=""
+CF_ACCESS_CLIENT_SECRET=""
+
+# Optional stable Hermes long-term-memory scope and deployment guidance.
+HERMES_SESSION_KEY="agent:main:voice-door:dm:owner"
+HERMES_INSTRUCTIONS="For website work, use /srv/hermes-sites/demo and deploy the production build to the configured Cloudflare Pages project."
+
+# Optional OpenAI session overrides.
+REALTIME_MODEL="gpt-realtime-2.1"
+REALTIME_VOICE="marin"
